@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>小学英语第一课</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #4169e1;
+            text-align: center;
+        }
+        .card {
+            background-color: #e6f2ff;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        .card h2 {
+            color: #4169e1;
+            margin-top: 0;
+        }
+        .word-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .word-item {
+            background-color: #b0c4de;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+        }
+        .sentence-list {
+            margin-top: 10px;
+        }
+        .sentence-item {
+            background-color: #87cefa;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+        .game-area {
+            background-color: #90ee90;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        .quiz-area {
+            background-color: #ffa07a;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        .welcome {
+            text-align: center;
+            color: #4169e1;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>小学英语第一课</h1>
+        <div class="welcome">
+            欢迎来到英语学习页面！请选择下面的学习内容。
+        </div>
+        
+        <div class="card">
+            <h2>学习目标</h2>
+            <ul>
+                <li>学习基础英语词汇</li>
+                <li>掌握简单英语句子</li>
+                <li>通过游戏学习英语</li>
+                <li>完成小测验练习</li>
+            </ul>
+        </div>
+        
+        <div class="card">
+            <h2>词汇学习</h2>
+            <div class="word-list">
+                <div class="word-item">hello - 你好</div>
+                <div class="word-item">goodbye - 再见</div>
+                <div class="word-item">thank you - 谢谢</div>
+                <div class="word-item">please - 请</div>
+                <div class="word-item">sorry - 对不起</div>
+                <div class="word-item">yes - 是</div>
+                <div class="word-item">no - 不</div>
+                <div class="word-item">okay - 好的</div>
+                <div class="word-item">right - 对的</div>
+                <div class="word-item">wrong - 错的</div>
+                <div class="word-item">apple - 苹果</div>
+                <div class="word-item">banana - 香蕉</div>
+                <div class="word-item">cat - 猫</div>
+                <div class="word-item">dog - 狗</div>
+                <div class="word-item">egg - 鸡蛋</div>
+                <div class="word-item">fish - 鱼</div>
+                <div class="word-item">girl - 女孩</div>
+                <div class="word-item">boy - 男孩</div>
+                <div class="word-item">happy - 开心</div>
+                <div class="word-item">sad - 伤心</div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2>句子学习</h2>
+            <div class="sentence-list">
+                <div class="sentence-item">Hello, how are you? - 你好，你好吗？</div>
+                <div class="sentence-item">I'm fine, thank you. - 我很好，谢谢你。</div>
+                <div class="sentence-item">What's your name? - 你叫什么名字？</div>
+                <div class="sentence-item">My name is [name]. - 我叫[name]。</div>
+                <div class="sentence-item">Nice to meet you. - 很高兴认识你。</div>
+                <div class="sentence-item">Goodbye, see you later. - 再见，回头见。</div>
+                <div class="sentence-item">Thank you very much. - 非常感谢你。</div>
+                <div class="sentence-item">You're welcome. - 不客气。</div>
+                <div class="sentence-item">I'm sorry. - 对不起。</div>
+                <div class="sentence-item">That's okay. - 没关系。</div>
+            </div>
+        </div>
+        
+        <div class="game-area">
+            <h2>颜色游戏</h2>
+            <p>请说出这些颜色的英语单词：</p>
+            <div style="display: flex; gap: 10px; margin-top: 10px;">
+                <div style="background-color: red; width: 50px; height: 50px; border-radius: 5px;"></div>
+                <div style="background-color: blue; width: 50px; height: 50px; border-radius: 5px;"></div>
+                <div style="background-color: green; width: 50px; height: 50px; border-radius: 5px;"></div>
+                <div style="background-color: yellow; width: 50px; height: 50px; border-radius: 5px;"></div>
+                <div style="background-color: orange; width: 50px; height: 50px; border-radius: 5px;"></div>
+            </div>
+        </div>
+        
+        <div class="quiz-area">
+            <h2>小测验</h2>
+            <p>请回答：hello 的中文意思是什么？</p>
+            <input type="text" placeholder="输入你的答案..." style="padding: 8px; margin-top: 10px; width: 100%;">
+            <button style="background-color: #4169e1; color: white; padding: 10px 20px; border: none; border-radius: 5px; margin-top: 10px;">提交答案</button>
+        </div>
+    </div>
+</body>
+</html>
